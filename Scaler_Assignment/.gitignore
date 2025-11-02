@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# State and cache artifacts
+state/
+data/raw/
+
+# macOS
+.DS_Store
+
+# Keep processed JSONL tracked
+!data/processed/issues.jsonl

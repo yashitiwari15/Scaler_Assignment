@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=67.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apache-jira-scraper"
+version = "0.1.0"
+description = "Resumable pipeline that scrapes Apache Jira issues into JSONL corpora."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+jira-scraper = "jira_scraper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

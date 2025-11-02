@@ -1,0 +1,2 @@
+[console_scripts]
+jira-scraper = jira_scraper.cli:main
