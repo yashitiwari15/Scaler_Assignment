@@ -6,6 +6,8 @@ This repository contains a resumable data ingestion pipeline that downloads publ
 
 Use the pipeline to collect data from any three (or more) Apache projects by supplying their Jira project keys (for example `HADOOP`, `SPARK`, `KAFKA`).
 
+
+
 ## Quick Start
 
 ```bash
